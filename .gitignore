@@ -1,0 +1,5 @@
+queue/
+logs/
+__pycache__/
+*.pyc
+client_state.json
